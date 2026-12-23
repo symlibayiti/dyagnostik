@@ -1,0 +1,17 @@
+# Fichye sistèm
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editè
+.vscode/
+.idea/
+
+# Fichye tanporè
+*.log
+*.tmp
+node_modules/
+
+# Pa janm mete sa yo nan depo a
+.env
+*.zip
