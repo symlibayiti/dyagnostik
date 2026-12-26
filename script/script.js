@@ -12,6 +12,9 @@ var WAITLIST_URL = "https://whatsapp.com/channel/0029Vb9cs1SInlqGX05xHO2k";
 // AVÈTISMAN sou paj akey la (kite l vid "" pou retire l)
 var AVETISMAN = "Tès sa a fèt pou moun ki deja gen yon konpetans yo idantifye, menm si yo ap kòmanse l. Si w poko chwazi youn, chwazi sa w pi pre pou w fè a anvan w kòmanse tès la.";
 
+// Lyen fòm Google la pou ekstre gratis la (Google Forms > Voye > ikòn lyen > kopye). Kite l vid "" pou kache bouton an.
+var FORM_URL = "https://forms.gle/r1pEu7irG3Gv1a4x9";
+
 var P = ["Konpetans","Metòd","Repitasyon","Jesyon finansye"];
 
 // ==========================================================
@@ -150,8 +153,13 @@ function done(){
   var txt = "Bonjou SYMLIB ! Mwen fenk fè dyagnostik « Ki poto ki fèb nan baz ou a ? ». Nòt mwen : " + total + "/24. Mayon fèb mwen : " + P[weak] + ". Mwen vle achte liv « Pèsonn pap vin sove w (Volim 1 : KONSTWI) » a. Mèsi !";
   var base = /X/.test(WA_NUMBER) ? "https://wa.me/" : "https://wa.me/" + WA_NUMBER;
   $("wa").href = base + "?text=" + encodeURIComponent(txt);
-  var buyTxt = "Bonjou SYMLIB ! Mwen vle achte liv « Pèsonn pap vin sove w » (Volim 1 : KONSTWI).";
+  var buyTxt = "Bonjou SYMLIB ! Mwen vle achte liv « Pèsonn pap vin sove w (Volim 1 : KONSTWI) » a.";
   $("buywa").href = WA_BUY_URL || (base + "?text=" + encodeURIComponent(buyTxt));
+  var ex = $("ekstre");
+  if (ex) {
+    ex.href = FORM_URL || "#";
+    ex.classList.toggle("hide", !FORM_URL);
+  }
   $("pb").style.width = "100%";
   show(2);
 }
