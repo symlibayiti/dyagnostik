@@ -14,6 +14,8 @@ var AVETISMAN = "Tès sa a fèt pou moun ki deja gen yon konpetans yo idantifye,
 
 // Lyen fòm Google la pou ekstre gratis la (Google Forms > Voye > ikòn lyen > kopye). Kite l vid "" pou kache bouton an.
 var FORM_URL = "https://forms.gle/r1pEu7irG3Gv1a4x9";
+// Vèsyon entegre fòm nan (se li ki louvri nan paj la, san kite tès la). FORM_URL sèvi sèlman kòm lyen sekou.
+var FORM_EMBED_URL = "https://docs.google.com/forms/d/e/1FAIpQLSejz3BBCWOKYK6-HQ6g_7_69W5ioCEOOeNky492931ya1_a6g/viewform?embedded=true";
 
 var P = ["Konpetans","Metòd","Repitasyon","Jesyon finansye"];
 
@@ -156,10 +158,7 @@ function done(){
   var buyTxt = "Bonjou SYMLIB ! Mwen vle achte liv « Pèsonn pap vin sove w (Volim 1 : KONSTWI) » a.";
   $("buywa").href = WA_BUY_URL || (base + "?text=" + encodeURIComponent(buyTxt));
   var ex = $("ekstre");
-  if (ex) {
-    ex.href = FORM_URL || "#";
-    ex.classList.toggle("hide", !FORM_URL);
-  }
+  if (ex) ex.classList.toggle("hide", !FORM_EMBED_URL);
   $("pb").style.width = "100%";
   show(2);
 }
@@ -196,6 +195,23 @@ br.setAttribute("role", "button"); br.setAttribute("tabindex", "0");
 br.setAttribute("title", "Retounen nan paj akey la"); br.style.cursor = "pointer";
 br.onclick = home;
 br.onkeydown = function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); home(); } };
+
+// ---------- Fòm ekstre gratis la (nan paj la) ----------
+function openForm(){
+  var f = $("fmf");
+  if (!f.getAttribute("src")) f.src = FORM_EMBED_URL;
+  $("fmo").href = FORM_URL || FORM_EMBED_URL;
+  $("fm").classList.remove("hide");
+  document.body.style.overflow = "hidden";
+  $("fmx").focus();
+}
+function closeForm(){
+  $("fm").classList.add("hide");
+  document.body.style.overflow = "";
+}
+function on(id, fn){ var el = $(id); if (el) el.onclick = fn; }
+on("ekstre", openForm); on("ekstre0", openForm); on("fmx", closeForm);
+document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeForm(); });
 
 // ---------- Bouton yo ----------
 $("bk").onclick = function(){ if (i > 0) { i--; ask(); } };
