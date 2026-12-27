@@ -7,6 +7,26 @@
     <meta name="claude:search"
         content="Tès gratis an kreyòl ayisyen ki pran 2 minit : 8 kesyon pou jwenn ki poto ki fèb nan baz ou (konpetans, metòd, repitasyon, jesyon finansye). Ou resevwa yon nòt sou 24 ak prensip pou bay plis atansyon nan liv Pèsonn pap vin sove w. Violèt ak jòn. Dyagnostik, quiz, auto-evalyasyon.">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description"
+        content="8 kesyon, 2 minit. Dekouvri ki poto ki fèb nan baz ou, epi pran ekstre gratis liv Pèsonn pap vin sove w.">
+
+    <!-- Aperçu lè w pataje lyen an (WhatsApp, Facebook, Telegram, LinkedIn, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SYMLIB">
+    <meta property="og:locale" content="ht_HT">
+    <meta property="og:url" content="https://symlibayiti.github.io/dyagnostik/">
+    <meta property="og:title" content="Ki poto ki fèb nan baz ou a ? Fè tès gratis la">
+    <meta property="og:description"
+        content="8 kesyon, 2 minit. Dekouvri ki poto ki fèb nan baz ou, epi pran ekstre gratis liv Pèsonn pap vin sove w.">
+    <meta property="og:image" content="https://symlibayiti.github.io/dyagnostik/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SYMLIB : Ki poto ki fèb nan baz ou a ? Tès gratis, 8 kesyon, 2 minit.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ki poto ki fèb nan baz ou a ? Fè tès gratis la">
+    <meta name="twitter:description"
+        content="8 kesyon, 2 minit. Dekouvri ki poto ki fèb nan baz ou, epi pran ekstre gratis liv Pèsonn pap vin sove w.">
+    <meta name="twitter:image" content="https://symlibayiti.github.io/dyagnostik/share.png">
     <link rel="icon" href="logo.png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap">
     <link rel="stylesheet" href="styles/style.css">
@@ -19,15 +39,18 @@
         </div>
 
         <section id="s0">
-            <img class="banner" src="banner-dyagnostik.png" alt="SYMLIB : Ou se yon sistèm ekonomik" width="1584"
-                height="396">
+            <picture>
+                <source media="(max-width: 600px)" srcset="banner-dyagnostik-mobil.png" width="610" height="200">
+                <img class="banner" src="banner-dyagnostik.png" alt="SYMLIB : Bati baz ou anvan li twò ta" width="1000"
+                    height="200">
+            </picture>
             <h1>Ki poto ki fèb nan baz ou a ?</h1>
             <p>8 kesyon. 2 minit. Pa gen repons ki bon oswa move : gen sèlman repons ki vre.</p>
             <p>Nan fen an, w ap konnen ki poto ki fè baz ou a frajil, ak ki prensip pou w bay plis atansyon.</p>
             <p class="mute">Se yon tès pou reflechi, pa yon evalyasyon syantifik. Pèsonn pap wè repons ou yo sof si ou
                 deside pataje rezilta a.</p>
             <div class="stack"><button class="main" id="go">Kòmanse tès la</button>
-                <button class="alt" id="ekstre0" type="button">Pa gen tan ? Pran ekstrè gratis la dirèkteman</button>
+                <button class="alt" id="ekstre0" type="button">Pa gen tan ? Pran ekstre gratis la dirèkteman</button>
             </div>
         </section>
 
@@ -52,7 +75,7 @@
                 <p style="margin:0"><b id="wkp"></b></p>
             </div>
             <div class="stack">
-                <button class="main" id="ekstre" type="button">Pran ekstrè gratis la</button>
+                <button class="main" id="ekstre" type="button">Pran ekstre gratis la</button>
                 <div class="buyrow">
                     <a class="btn buy" id="buy" href="https://payhip.com/b/OEqCD" target="_blank"
                         rel="noopener"><span>Achte sou Payhip</span><small>Dola, ak kat</small></a>
@@ -66,7 +89,7 @@
             </div>
             <div id="msg" aria-live="polite"></div>
             <p class="mute" style="margin-top:18px">Ou an Ayiti ? Peye ak MonCash / NatCash via WhatsApp.
-                Itilize Payhip si w nan dyaspora oswa w vle peye an dola (ak kat).</p>
+                Itilize Payhip si w nan dyaspora oswa w vle peye an dola meriken (ak kat).</p>
             <p class="mute">Liv la gen tout fason pou w korije poto sa a : <b>Pèsonn pap vin sove w - Volim 1 :
                     KONSTWI (enspire de Steve Jobs)</b>.</p>
         </section>
@@ -77,14 +100,13 @@
     </main>
 
     <div id="fm" class="hide" role="dialog" aria-modal="true" aria-label="Fòm ekstre gratis la">
-        <div class="fm-bar"><span>Ekstrè gratis la</span><button class="ghost" id="fmx" type="button">Fèmen ✕</button>
+        <div class="fm-bar"><span>Ekstre gratis la</span><button class="ghost" id="fmx" type="button">Fèmen ✕</button>
         </div>
         <iframe id="fmf" title="Fòm ekstre gratis la"></iframe>
         <p class="fm-alt"><a id="fmo" href="#" target="_blank" rel="noopener">Fòm nan pa louvri ? Klike la.</a></p>
     </div>
 
     <script src="script/script.js"></script>
-
 </body>
 
 </html>
