@@ -447,12 +447,3 @@ button:focus-visible,
     border-radius: 14px;
     margin: 0 0 22px;
 }
-
-/* Sou telefòn : zoom sou logo ak fraz la pou yo pa vin twò piti */
-@media (max-width: 600px) {
-    .banner {
-        aspect-ratio: 2 / 1;
-        object-fit: cover;
-        object-position: 50% 50%;
-    }
-}
