@@ -447,3 +447,12 @@ button:focus-visible,
     border-radius: 14px;
     margin: 0 0 22px;
 }
+
+/* Sou telefòn : menm imaj la, men koupe nan mitan an pou icon an ak fraz la rete gwo (pa bezwen yon dezyèm fichye) */
+@media (max-width: 600px) {
+    .banner {
+        aspect-ratio: 610 / 200;
+        object-fit: cover;
+        object-position: 23% 50%;
+    }
+}
