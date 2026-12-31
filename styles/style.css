@@ -463,36 +463,21 @@ button:focus-visible,
    ========================================================== */
 
 .credit {
-    margin-top: 28px;
-    padding-top: 20px;
-    border-top: 2px solid var(--line);
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
     text-align: center;
-    font-size: 13px;
     color: var(--mute);
+    font-size: 12px;
+    line-height: 1.8;
 }
 
 .credit strong {
-    display: block;
-    font-size: 18px;
-    font-weight: 800;
-    letter-spacing: .08em;
-    color: var(--pur);
-    margin-bottom: 4px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    color: var(--ink);
 }
 
 .credit p {
-    margin: 0 0 4px;
-}
-
-.credit-title {
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    margin-bottom: 10px !important;
-}
-
-.credit-copy {
-    margin-top: 10px !important;
-    font-size: 12px;
+    margin: 0;
 }
