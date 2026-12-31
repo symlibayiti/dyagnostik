@@ -456,3 +456,43 @@ button:focus-visible,
         object-position: 23% 50%;
     }
 }
+
+
+/* ==========================================================
+   9. KREDI SYMLIB (anba paj la)
+   ========================================================== */
+
+.credit {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 2px solid var(--line);
+    text-align: center;
+    font-size: 13px;
+    color: var(--mute);
+}
+
+.credit strong {
+    display: block;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    color: var(--pur);
+    margin-bottom: 4px;
+}
+
+.credit p {
+    margin: 0 0 4px;
+}
+
+.credit-title {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 10px !important;
+}
+
+.credit-copy {
+    margin-top: 10px !important;
+    font-size: 12px;
+}

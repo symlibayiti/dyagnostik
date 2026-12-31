@@ -178,7 +178,7 @@ $("go").parentNode.appendChild(rst);
 function refreshStart(){
   var n = nb(), fini = complete();
   $("go").textContent = n === 0 ? "Kòmanse tès la" : fini ? "Wè rezilta m" : "Kontinye tès la";
-  rst.textContent = fini ? "Refè tès la" : "Rekòmanse nan zewo";
+  rst.textContent = fini ? "Refè tès la" : "Tounen nan kòmansman an";
   rst.classList.toggle("hide", n === 0);
 }
 function home(){ $("msg").textContent = ""; refreshStart(); show(0); }
